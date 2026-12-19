@@ -2,7 +2,7 @@
 
 ## 3.1.0
 
-- Agents run `bash scripts/ci-local.sh` before a commit is pushed and before a PR is merged. GitHub-hosted `Check package` is `workflow_dispatch` only.
+- Agents run `bash scripts/ci-local.sh` before a commit is pushed and before a PR is merged. GitHub-hosted `Check package` is `workflow_dispatch` only. The local script always installs Claude Code 2.1.237 before `claude plugin validate`, even when another `claude` is already on PATH.
 - Added pattern #26 and section F for replies that re-explain context the reader already has (#269). It acts on replies, not standalone writing. 26 patterns total.
 - Extended the core rule so "something the reader did not already have" counts the surrounding conversation, not only earlier text.
 - Widened #25 to text that describes its own sourcing, assembly, or layout (#290), and added headings written for effect to #20.
