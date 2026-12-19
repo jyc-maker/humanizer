@@ -29,7 +29,7 @@ Keep `SKILL.md` and `README.md` in sync.
 - **Description:** The plugin manifests use the first sentence of the `SKILL.md` description.
 - **Length:** Every word of `SKILL.md` is read on each use. The validator caps it at 5,500 words; a change that adds words should earn them.
 - **History:** Add a short `CHANGELOG.md` note for any behavior change or non-obvious fix.
-- **Checks:** Before publishing, run `python3 scripts/validate-package.py`, `npx skills add . --list`, and `claude plugin validate .`.
+- **Checks:** Before a commit is pushed and before a PR is merged, run `bash scripts/ci-local.sh`. That script runs `python3 scripts/validate-package.py`, `npx skills add . --list`, and `claude plugin validate .`. GitHub-hosted `Check package` is `workflow_dispatch` only.
 
 ## Writing style
 

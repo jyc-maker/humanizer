@@ -1,9 +1,11 @@
 name: Check package
 
+# GitHub-hosted runs bill the account. Agents run the same checks locally
+# (`scripts/ci-local.sh`) before a commit is pushed and before a PR is merged.
+# Manual dispatch stays available. Push and pull_request do not start this
+# workflow.
 on:
-  pull_request:
-  push:
-    branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
