@@ -202,10 +202,6 @@ The patterns are numbered by strength and frequency. The first five justify an e
 
 Before a commit is pushed and before a PR is merged, run `bash scripts/ci-local.sh`. GitHub-hosted `Check package` is `workflow_dispatch` only.
 
-## Checks
-
-Before a commit is pushed and before a PR is merged, run `bash scripts/ci-local.sh`. GitHub-hosted `Check package` is `workflow_dispatch` only.
-
 ## Version history
 
 See [CHANGELOG.md](CHANGELOG.md).
